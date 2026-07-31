@@ -1,0 +1,20 @@
+# AffectCeiling / BACE --- reproducibility environment manifest
+# Two environments were used; versions below are the actually installed ones.
+#
+# (1) GPU inference environment (university H100/RTX PRO 6000 server):
+#     used only to obtain the classifier predictions
+#     (results/e2_sota_predictions.csv, results/e2_multimodel*.csv).
+#     Python 3.10 (NGC pytorch container), CUDA 12.x.
+torch==2.2.*
+transformers==4.44.2
+#
+# (2) CPU analysis environment (local, macOS, Python 3.11.3):
+#     ceiling estimation, aleatoric/epistemic decomposition, robustness
+#     experiments A2-A4, and all figures. These are the versions that
+#     produced results/e_estimator_comparison.csv,
+#     results/e_deconv_realn_recovery.csv,
+#     results/e_uncertainty_sensitivity.csv, and figures/.
+numpy==1.26.4
+scipy==1.17.1
+pandas==1.5.3
+matplotlib==3.11.0

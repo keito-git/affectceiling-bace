@@ -1,0 +1,23 @@
+# Datasets are NOT distributed with this repository (see README).
+data/
+
+# Generated outputs
+results/
+figures/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# API keys / secrets (never commit)
+*.env
+.env
+
+# OS / editor
+.DS_Store
+*.swp
